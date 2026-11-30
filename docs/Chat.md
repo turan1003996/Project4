@@ -1188,3 +1188,29 @@ Verified both image files exist and git diff --check passes.
 -1
 8:02 AM
 30s
+
+
+
+
+
+
+I have updated the filenames for Project 2 and Project 3 inside the "media" folder and filled in their descriptions in projects.html. Please review and update the workspace files directly:
+
+1. Verify Image Paths: Check projects.html to ensure the src attributes for Project 2 and Project 3 match the exact updated filenames inside the "media/" directory so there are no broken links.
+2. Inspect & Standardize Dimensions: Review the image sizing and container layout in style.css across all three projects (Project 1, Project 2, and Project 3). Ensure consistent framing, proper aspect ratios, object-fit: contain; (with zero cropping or excessive zooming), and uniform card heights/widths across desktop and mobile viewports.
+3. Sync README.md: Update the directory tree in README.md so the listed filenames inside "media/" match the newly renamed Project 2 and Project 3 image files.
+
+Apply these checks and edits directly to the workspace files.
+
+
+
+
+Confirmed all three src paths match files in media/; the Project 2 and 3 filenames are Project 2.jpg and Project 3.jpg.
+Standardized the cards with equal-height grid rows and a shared 16:9 image frame. Images use object-fit: contain and a responsive height cap.
+Updated the project list and media filenames in docs/README.md.
+git diff --check passes. The existing unrelated edits in docs/Chat.md were left untouched.
+
++16
+-10
+8:19 AM
+1m 28s
