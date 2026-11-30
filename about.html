@@ -55,9 +55,9 @@
             <p class="eyebrow">The midnight lab · mini-game</p>
             <h2 id="game-title">Clear the way to my story</h2>
             <p>
-              Guide the Night Scholar through a pixel-art city and tag six
-              wandering shadow sprites with harmless light pulses. Each one
-              reveals a chapter from my portfolio.
+              Guide the Night Scholar through a pixel-art city and shoot
+              incoming shadow sprites with light pulses. Clear all six sprites
+              to unlock the six story milestones.
             </p>
           </div>
         </div>
@@ -89,7 +89,7 @@
             <button class="game-button" id="start-game" type="button">Start the game</button>
             <button class="game-button" id="pause-game" type="button" hidden>Pause</button>
             <p class="game-instructions" id="game-instructions">
-              Move: arrow keys or WASD · Pulse: Space · Pause: P
+              Move: arrow keys or WASD · Shoot light pulses: Space · Pause: P
             </p>
           </div>
 
@@ -110,13 +110,13 @@
       <section class="container unlock-section" aria-labelledby="chapters-title">
         <h2 id="chapters-title">Story milestones</h2>
         <p class="intro-note">
-          Tag a sprite in the game to unlock each chapter. Complete all six
-          to finish the run.
+          Shoot and clear incoming sprites to unlock the milestone cards. Clear
+          all six to finish the run.
         </p>
         <div class="unlock-grid">
           <article class="unlock-card is-locked" data-chapter="0" aria-label="Locked: Background">
             <span class="lock-icon" aria-hidden="true">?</span>
-            <p>Chapter 1 is locked. Tag a shadow sprite to reveal my background.</p>
+            <p>Chapter 1 is locked. Clear a shadow sprite to reveal my background.</p>
             <div class="chapter-content" hidden>
               <p class="unlock-type">Background</p>
               <h3>From Qazakh to Baku</h3>
@@ -143,7 +143,7 @@
           </article>
           <article class="unlock-card is-locked" data-chapter="3" aria-label="Locked: Current learning">
             <span class="lock-icon" aria-hidden="true">?</span>
-            <p>Chapter 4 is locked. Tag another sprite to reveal what I’m learning.</p>
+            <p>Chapter 4 is locked. Clear another sprite to reveal what I’m learning.</p>
             <div class="chapter-content" hidden>
               <p class="unlock-type">Current learning</p>
               <h3>Building for the web</h3>
@@ -162,7 +162,7 @@
           </article>
           <article class="unlock-card is-locked" data-chapter="5" aria-label="Locked: Favorite player and inspiration">
             <span class="lock-icon" aria-hidden="true">?</span>
-            <p>Chapter 6 is locked. Tag the final sprite to reveal who inspires me.</p>
+            <p>Chapter 6 is locked. Clear the final sprite to reveal who inspires me.</p>
             <div class="chapter-content" hidden>
               <p class="unlock-type">Favorite player and inspiration</p>
               <h3>Cristiano Ronaldo</h3>
@@ -388,7 +388,7 @@
             context.fillStyle = "#dbe8ef";
             context.font = "16px Segoe UI, sans-serif";
             const hint = gameState === "ready"
-              ? `Tag ${chapters.length} shadow sprites to uncover ${chapters.length} chapters`
+              ? `Shoot and clear ${chapters.length} shadow sprites to uncover ${chapters.length} chapters`
               : gameState === "won"
                 ? `All ${chapters.length} chapters are now open below`
                 : gameState === "lost"
@@ -454,7 +454,7 @@
             icon.setAttribute("aria-hidden", "true");
             icon.textContent = "?";
             const message = document.createElement("p");
-            message.textContent = `Chapter ${index + 1} is locked. Tag a shadow sprite to reveal it.`;
+            message.textContent = `Chapter ${index + 1} is locked. Clear a shadow sprite to reveal it.`;
             card.prepend(icon, message);
           });
           held.clear();
@@ -462,7 +462,7 @@
           startButton.textContent = "Restart game";
           pauseButton.hidden = false;
           pauseButton.textContent = "Pause";
-          statusLabel.textContent = "The run is on. Move around and tag the sprites with light pulses.";
+          statusLabel.textContent = "The run is on. Move around and shoot the sprites with light pulses.";
           updateHud();
           drawScene();
           canvas.focus();

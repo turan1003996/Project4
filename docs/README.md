@@ -1,8 +1,6 @@
 # SITE 1101 Personal Portfolio
 
-A personal portfolio website created for SITE 1101. It introduces the author, shares background and activities through an interactive About page, presents three projects, and summarizes education and career development.
-
-> Before publishing, replace the sample name, text, photo, project details, and GitHub repository link with your own.
+Turan Shahvaladov's SITE 1101 portfolio brings together an introduction, personal background, and career interests. The About page includes a mini-game where visitors clear shadow sprites to unlock six milestones, and the Projects page features work on logic gates, an Hour of Code visit, and robotics.
 
 ## Project structure
 
@@ -13,6 +11,8 @@ A personal portfolio website created for SITE 1101. It introduces the author, sh
 ├── projects.html   # Project descriptions and screenshots
 ├── career.html     # Education, technical skills, volunteering, and career activity
 ├── style.css       # Shared layout, typography, and responsive styles
+├── .vscode/
+│   └── settings.json
 ├── docs/
 │   ├── README.md   # Project documentation
 │   └── Chat.md     # Project notes
@@ -29,7 +29,7 @@ A personal portfolio website created for SITE 1101. It introduces the author, sh
 ## Features
 
 - Responsive layout with consistent navigation and footer across pages.
-- Interactive About page with a gamified milestone tracker.
+- About page with a mini-game that unlocks six personal milestones.
 - Three project cards with descriptions and screenshots.
 - Shared CSS for a consistent visual style.
 
