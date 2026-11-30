@@ -1,6 +1,6 @@
 # SITE 1101 Personal Portfolio
 
-A personal portfolio website created for SITE 1101. It introduces the author, shares background and activities through an interactive About page, presents Project 1, and summarizes education and career development.
+A personal portfolio website created for SITE 1101. It introduces the author, shares background and activities through an interactive About page, presents three projects, and summarizes education and career development.
 
 > Before publishing, replace the sample name, text, photo, project details, and GitHub repository link with your own.
 
@@ -10,7 +10,7 @@ A personal portfolio website created for SITE 1101. It introduces the author, sh
 .
 ├── index.html      # Home page and introduction
 ├── about.html      # Background, qualifications, activities, and quest tracker
-├── projects.html   # Project 1 description and screenshot
+├── projects.html   # Project descriptions and screenshots
 ├── career.html     # Education, technical skills, volunteering, and career activity
 ├── style.css       # Shared layout, typography, and responsive styles
 ├── docs/
@@ -21,6 +21,8 @@ A personal portfolio website created for SITE 1101. It introduces the author, sh
     ├── Turan Picture.png
     ├── certificate.jpg
     ├── Project 1.jpg
+    ├── Project 2.jpg
+    ├── Project 3.jpg
     └── ada.image.jpg
 ```
 
@@ -28,7 +30,7 @@ A personal portfolio website created for SITE 1101. It introduces the author, sh
 
 - Responsive layout with consistent navigation and footer across pages.
 - Interactive About page with a gamified milestone tracker.
-- Project 1 card with a description and screenshot.
+- Three project cards with descriptions and screenshots.
 - Shared CSS for a consistent visual style.
 
 ## Run locally
